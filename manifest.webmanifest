@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "21_iHub — Apple, thoughtfully chosen.",
+  "short_name": "21_iHub",
+  "description": "Discover the Apple devices and accessories you love at 21_iHub.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
